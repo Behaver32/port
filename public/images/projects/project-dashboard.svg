@@ -1,0 +1,16 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 800'>
+  <defs>
+    <linearGradient id='bg' x1='1' x2='0' y1='0' y2='1'>
+      <stop offset='0%' stop-color='#212028'/>
+      <stop offset='100%' stop-color='#050506'/>
+    </linearGradient>
+  </defs>
+  <rect width='1200' height='800' fill='url(#bg)'/>
+  <rect x='140' y='160' width='920' height='500' rx='24' fill='rgba(255,255,255,0.05)' stroke='rgba(255,255,255,0.12)'/>
+  <rect x='190' y='220' width='230' height='390' rx='16' fill='rgba(255,255,255,0.1)'/>
+  <rect x='450' y='220' width='560' height='130' rx='16' fill='rgba(255,255,255,0.08)'/>
+  <rect x='450' y='380' width='260' height='230' rx='16' fill='rgba(255,255,255,0.08)'/>
+  <rect x='750' y='380' width='260' height='230' rx='16' fill='rgba(255,255,255,0.08)'/>
+  <text x='180' y='640' fill='white' font-family='Manrope, sans-serif' font-size='58'>Atelier Identity</text>
+</svg>
+

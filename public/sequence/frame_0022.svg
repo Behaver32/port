@@ -1,0 +1,22 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1920 1080'>
+  <defs>
+    <linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'>
+      <stop offset='0%' stop-color='hsl(227,70%,13%)'/>
+      <stop offset='100%' stop-color='hsl(300,72%,7%)'/>
+    </linearGradient>
+    <radialGradient id='g1' cx='35%' cy='30%' r='42%'>
+      <stop offset='0%' stop-color='rgba(170,220,255,0.72)'/>
+      <stop offset='100%' stop-color='rgba(170,220,255,0)'/>
+    </radialGradient>
+    <radialGradient id='g2' cx='65%' cy='72%' r='36%'>
+      <stop offset='0%' stop-color='rgba(200,255,157,0.65)'/>
+      <stop offset='100%' stop-color='rgba(200,255,157,0)'/>
+    </radialGradient>
+  </defs>
+  <rect width='1920' height='1080' fill='url(#bg)'/>
+  <circle cx='527' cy='349' r='420' fill='url(#g1)'/>
+  <circle cx='1154' cy='722' r='360' fill='url(#g2)'/>
+  <path d='M 120 910 C 520 520 850 1080 1800 460' stroke='rgba(255,255,255,0.17)' stroke-width='4' fill='none'/>
+  <path d='M 90 820 C 500 430 860 1000 1820 390' stroke='rgba(255,255,255,0.08)' stroke-width='2' fill='none'/>
+</svg>
+

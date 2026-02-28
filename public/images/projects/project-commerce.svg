@@ -1,0 +1,19 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 800'>
+  <defs>
+    <linearGradient id='bg' x1='0' x2='1' y1='1' y2='0'>
+      <stop offset='0%' stop-color='#2f1f14'/>
+      <stop offset='100%' stop-color='#070706'/>
+    </linearGradient>
+    <linearGradient id='line' x1='0' x2='1'>
+      <stop offset='0%' stop-color='#ffd29d' stop-opacity='0'/>
+      <stop offset='50%' stop-color='#ffd29d' stop-opacity='0.8'/>
+      <stop offset='100%' stop-color='#ffd29d' stop-opacity='0'/>
+    </linearGradient>
+  </defs>
+  <rect width='1200' height='800' fill='url(#bg)'/>
+  <rect x='120' y='140' width='420' height='520' rx='28' fill='rgba(255,255,255,0.06)'/>
+  <rect x='580' y='140' width='500' height='520' rx='28' fill='rgba(255,255,255,0.04)' stroke='rgba(255,255,255,0.14)'/>
+  <path d='M150 360H1040' stroke='url(#line)' stroke-width='10'/>
+  <text x='170' y='620' fill='white' font-family='Manrope, sans-serif' font-size='58' opacity='0.92'>Kinetic Commerce</text>
+</svg>
+
